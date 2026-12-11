@@ -17,10 +17,8 @@ public abstract class LibraryItem implements Borrowable {
         this.borrowerName = "";
     }
 
-    // Abstract method for Polymorphism
     public abstract String getDetails();
 
-    // Getters and Setters with Validation (Encapsulation)
     public int getId() { return id; }
 
     public String getTitle() { return title; }
@@ -42,7 +40,6 @@ public abstract class LibraryItem implements Borrowable {
 
     public String getBorrowerName() { return borrowerName; }
 
-    // Borrowable Interface Implementation
     @Override
     public void borrow(String borrowerName) {
         if (borrowerName == null || borrowerName.trim().isEmpty()) {
