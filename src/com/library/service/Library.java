@@ -13,6 +13,7 @@ public class Library {
 
     public Library() {
         addBook("It Ends with Us", "Colleen Hoover", 2016, "Fiction");
+        addBook("To All the Boys I've Loved Before", "Jenny Han", 2014, "Fiction");
         addBook("Atomic Habits", "James Clear", 2018, "Non-Fiction");
         addMagazine("Time Magazine", 2025, 18);
     }
