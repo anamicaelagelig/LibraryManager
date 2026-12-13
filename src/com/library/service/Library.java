@@ -12,9 +12,9 @@ public class Library {
     private int nextId = 1;
 
     public Library() {
-        addBook("Clean Code", "Robert C. Martin", 2008, "Technology");
-        addBook("The Hobbit", "J.R.R. Tolkien", 1937, "Fantasy");
-        addMagazine("National Geographic", 2024, 142);
+        addBook("It Ends with Us", "Colleen Hoover", 2016, "Fiction");
+        addBook("Atomic Habits", "James Clear", 2018, "Non-Fiction");
+        addMagazine("Time Magazine", 2025, 18);
     }
 
     public int generateId() {
