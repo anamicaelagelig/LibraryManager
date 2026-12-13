@@ -28,6 +28,9 @@ Personal Library Manager is a desktop Java Swing application for organizing, tra
 ![Personal Library Manager Screenshot](docs/screenshot.png)
 
 ---
+## UML Class Diagram
+![UML Class Diagram](docs/uml.png)
+---
 
 ## Reflection
 Building the Personal Library Manager app was honestly a really rewarding experience because it finally helped me connect the object-oriented concepts we learned in class to an actual working desktop program. Looking back, the hardest part of the project was getting all the Java Swing components to cooperate—especially making sure the `JTable` updated properly every time I added, edited, deleted, or searched for an item. Figuring out user input validation, like stopping invalid publication years or making sure someone couldn't borrow an item that was already checked out, also took a lot of trial and error and debugging. On top of the coding itself, learning how to manage my Git commits and clean up my commit history showed me how much easier life gets when you save your progress step by step instead of trying to fix everything right before the deadline.
